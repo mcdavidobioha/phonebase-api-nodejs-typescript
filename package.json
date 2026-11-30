@@ -1,0 +1,22 @@
+{
+  "name": "phonebase-api-nodejs-typescript",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Node.js and TypeScript port of the Phonebase device specifications API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node --experimental-strip-types --watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.9.3"
+  }
+}

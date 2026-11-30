@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="188" viewBox="0 0 900 188" role="img" aria-labelledby="title">
+  <title id="title">Phonebase request flow: client to Node.js API to GSMArena</title>
+  <rect width="900" height="188" rx="18" fill="#101c18"/>
+  <g fill="#22372f" stroke="#89c19e">
+    <rect x="28" y="46" width="220" height="98" rx="10"/>
+    <rect x="317" y="46" width="266" height="98" rx="10"/>
+    <rect x="652" y="46" width="220" height="98" rx="10"/>
+  </g>
+  <path d="M257 95h50m-10-8 10 8-10 8M592 95h50m-10-8 10 8-10 8" stroke="#89c19e" stroke-width="2" fill="none"/>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <g fill="#f1fff6" font-size="22" font-weight="700">
+      <text x="138" y="85">Client</text>
+      <text x="450" y="85">Phonebase API</text>
+      <text x="762" y="85">GSMArena</text>
+    </g>
+    <g fill="#bfe3cc" font-size="14">
+      <text x="138" y="115">GET /api</text>
+      <text x="450" y="115">Brands · models · specifications</text>
+      <text x="762" y="115">Live catalog and spec pages</text>
+    </g>
+  </g>
+</svg>
